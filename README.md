@@ -1,5 +1,7 @@
 # Bismillah Nokshi Kaj — Website
 
+![Bismillah Nokshi Kaj website](screenshots/bismillah-project-cover.png)
+
 🌐 **Live website:** https://bismillahnokshikaj.com
 
 A business website designed and developed by **[Morning-IT](https://morningit.org)** for **বিসমিল্লাহ নকশী কাজ (Bismillah Nokshi Kaj)** — a leading RCC pillar design and duplex home exterior craftsmanship company in Bangladesh.
